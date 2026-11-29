@@ -2,7 +2,7 @@
 
 <div align="center">
 
-  <img src="./assets/logos/logo.svg" alt="Fantasy Music Player logo" width="180" />
+  <img src="./assets/logos/logo.svg" alt="Fantasy Music Player logo" width="420" />
 
   <h1>🎧 Fantasy Music Player</h1>
 

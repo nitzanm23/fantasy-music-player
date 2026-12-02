@@ -41,6 +41,16 @@ The original player follows the Modern Web music player tutorial credited below.
 
 ---
 
+## 🧭 How It Works
+
+1. Press **play** on the mini player at the bottom of the home screen. The last track you played is ready, with your shuffle, repeat, and volume settings.
+2. Tap the mini player to open the **full-screen player**: seek bar, previous and next, shuffle, repeat for the current track, and volume.
+3. Open the **playlist** to see all eight tracks, and tap one to play it.
+4. Lock your phone: the lock screen shows the track, and its play, skip, and seek buttons control the app.
+5. Open **About** for credits and links, or add the app to your home screen to open it full screen.
+
+---
+
 ## ✨ Features
 
 - **Mini player and full-screen player:** A bar with cover, title, and play button stays at the bottom of the home screen. Tapping it opens the full player with seek bar, previous/next, shuffle, repeat, and volume.

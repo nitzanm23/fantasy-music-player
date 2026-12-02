@@ -91,7 +91,10 @@
     button.querySelector(".sr-only").textContent = label;
   }
 
-  // iOS ignores audio.volume (the hardware buttons control it), so the slider would do nothing.
+  /**
+   * True if this browser lets a page set the volume. iOS ignores audio.volume (the hardware buttons
+   * control it), so the slider would do nothing there.
+   */
   function canSetVolume() {
     const probe = new Audio();
     probe.volume = 0.5;
@@ -99,8 +102,10 @@
   }
 
   // --- Saved Settings ---
-  // Saved values are checked one by one: a value that is missing, out of range, or edited by hand
-  // falls back to its default instead of breaking playback.
+  /**
+   * Saved values are checked one by one: a value that is missing, out of range, or edited by hand
+   * falls back to its default instead of breaking playback.
+   */
   function loadSettings() {
     try {
       const saved = JSON.parse(window.localStorage.getItem(CONFIG.STORAGE_KEY));
@@ -213,6 +218,7 @@
     else dom.audio.pause();
   }
 
+  /** A random track other than the current one, for shuffle. */
   function randomOtherIndex() {
     const offset = 1 + Math.floor(Math.random() * (SONGS.length - 1));
     return (state.index + offset) % SONGS.length;
@@ -225,6 +231,10 @@
     loadTrack(index, { autoplay: true });
   }
 
+  /**
+   * Restarts the track if it has played for more than 3 seconds; otherwise goes back to the
+   * previous track (in shuffle, the one played before).
+   */
   function previousTrack() {
     if (dom.audio.currentTime > CONFIG.RESTART_THRESHOLD_S) {
       dom.audio.currentTime = 0;
@@ -309,7 +319,7 @@
   }
 
   // --- Views: full-screen player, playlist drawer ---
-  // Only the visible layer can be reached with Tab or a screen reader.
+  /** Only the visible layer can be reached with Tab or a screen reader. */
   function updateInert() {
     dom.home.inert = state.isExpanded;
     dom.mini.inert = state.isExpanded;
@@ -342,6 +352,10 @@
   }
 
   // --- Hero Carousel ---
+  /**
+   * The featured slideshow on the home screen, with a pause button. It does not start with reduced
+   * motion or a single image.
+   */
   function initCarousel() {
     const images = dom.carouselImages;
     if (images.length < 2 || reducedMotion.matches) return;
@@ -381,6 +395,7 @@
   }
 
   // --- Media Session (lock screen, notification, headset buttons) ---
+  /** Shows the track's title, artist, and cover on the lock screen and in the notification. */
   function updateMediaSession(song) {
     if (!("mediaSession" in navigator)) return;
     navigator.mediaSession.metadata = new MediaMetadata({
@@ -397,6 +412,7 @@
     });
   }
 
+  /** Lets the lock screen, notification, and headset buttons play, pause, skip, and seek. */
   function initMediaSession() {
     if (!("mediaSession" in navigator)) return;
     const { audio } = dom;

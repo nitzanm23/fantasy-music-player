@@ -90,6 +90,7 @@ The original player follows the Modern Web music player tutorial credited below.
 fantasy-music-player/
 ├── index.html
 ├── manifest.webmanifest  # home screen name, colors, and icons (install as an app)
+├── sitemap.xml           # page list for search engines, linked from the root robots.txt
 ├── assets/
 │   ├── audio/            # eight tracks by Tanner Helland (MP3, CC BY 4.0)
 │   ├── icons/            # favicon, home screen icons, icon sprite

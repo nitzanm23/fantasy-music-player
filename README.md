@@ -112,7 +112,7 @@ fantasy-music-player/
 │   └── page-loader.js    # opening screen (runs before first paint)
 ├── vendor/               # self-hosted font and license files
 ├── docs/                 # README screenshots, demo GIF, signatures
-└── .github/              # CI workflow, html-validate and Lighthouse settings
+└── .github/              # CI workflow, Dependabot, html-validate and Lighthouse settings
 ```
 
 ---
@@ -131,7 +131,7 @@ Then open the address it prints (usually `http://localhost:8080`). Use a server 
 
 ### CI & deployment
 
-Every push and pull request runs [`ci.yml`](.github/workflows/ci.yml): `html-validate` checks the page, and Lighthouse CI fails the run if Accessibility, Best Practices, or SEO drop below 95. Pushes to `main` that pass are deployed to GitHub Pages, publishing only the runtime files.
+Every push and pull request runs [`ci.yml`](.github/workflows/ci.yml): `html-validate` checks the page, and Lighthouse CI fails the run if Accessibility, Best Practices, or SEO drop below 95. Pushes to `main` that pass are deployed to GitHub Pages, publishing only the runtime files. Dependabot opens one grouped update a month for the workflow's actions.
 
 ### Testing
 

@@ -145,7 +145,7 @@
         }),
       );
     } catch {
-      // Saving is a convenience; playback works without it.
+      // Saving is a convenience. Playback works without it.
     }
   }
 
@@ -208,7 +208,7 @@
 
   // --- Playback ---
   function play() {
-    // play() rejects if the browser blocks it or the track is replaced mid-load; the UI already
+    // play() rejects if the browser blocks it or the track is replaced mid-load. The UI already
     // follows the real state through the play/pause events, so there is nothing else to undo.
     dom.audio.play().catch(() => {});
   }
@@ -232,7 +232,7 @@
   }
 
   /**
-   * Restarts the track if it has played for more than 3 seconds; otherwise goes back to the
+   * Restarts the track if it has played for more than 3 seconds. Otherwise goes back to the
    * previous track (in shuffle, the one played before).
    */
   function previousTrack() {

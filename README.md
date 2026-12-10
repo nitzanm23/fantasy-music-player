@@ -77,7 +77,7 @@ The original player follows the Modern Web music player tutorial credited below.
 ## 🧰 Tech Stack
 
 - **HTML5 & CSS3:** custom properties, BEM, Flexbox, Grid, `dvh` units, safe-area insets
-- **Vanilla JavaScript:** Media Session API, `localStorage`, `<dialog>`, `inert`; no framework or build step
+- **Vanilla JavaScript:** Media Session API, `localStorage`, `<dialog>`, `inert`. No framework or build step
 - **Fredoka:** self-hosted variable font in `vendor/fonts/`
 - **Font Awesome Free 6.7.2:** 16 icons in one SVG sprite (`assets/icons/icons.svg`), plus one icon of my own
 - **GitHub Actions:** HTML validation, Lighthouse CI, and GitHub Pages deployment

@@ -88,7 +88,7 @@ html.is-loading .app-root {
 
   /*
    * reset.css shortens every animation to 0.01ms for reduced motion, which would fire
-   * the failsafes instantly. Restore their timing; they are timers, not motion.
+   * the failsafes instantly. Restore their timing. They are timers, not motion.
    */
   html.is-loading .page-loader,
   html.is-loading .app-root {

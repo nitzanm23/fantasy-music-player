@@ -274,7 +274,7 @@ body {
 }
 
 /* ========== RANGE INPUTS (seek, volume) ========== */
-/* app.js sets --fill (0%–100%) so the played part of the track is drawn in the accent color. */
+/* app.js sets --fill (0%-100%) so the played part of the track is drawn in the accent color. */
 .range {
   --fill: 0%;
   --track: linear-gradient(
@@ -416,7 +416,7 @@ body {
   font-size: 1.5rem;
 }
 
-/* app.js sets --progress (0–1). */
+/* app.js sets --progress (0-1). */
 .player__mini-progress {
   --progress: 0;
 
@@ -696,7 +696,7 @@ html:not(.has-js) .player__mini-toggle {
   font-size: 0.875rem;
 }
 
-/* Equalizer bars on the current track; they move only while music plays. */
+/* Equalizer bars on the current track. They move only while music plays. */
 .queue-card__equalizer {
   display: none;
   align-items: flex-end;

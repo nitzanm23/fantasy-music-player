@@ -2,7 +2,7 @@
  * Fantasy Music Player: "demo only" notice.
  *
  * The playlist cards on the home screen are sample content with no tracks behind them. They
- * carry `data-demo="<feature>"`; tapping one shows a short message instead of silently doing
+ * carry `data-demo="<feature>"`. Tapping one shows a short message instead of silently doing
  * nothing. One delegated listener covers every such control.
  */
 
